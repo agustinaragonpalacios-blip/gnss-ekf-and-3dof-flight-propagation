@@ -12,15 +12,18 @@ Modular MATLAB framework implementing statistical state estimation (7-state Exte
 
 ## Validation Highlights
 
-### 1. Kalman Filter Statistical Consistency (1,000 Monte Carlo Runs)
-* **Unbiased estimation:** Zero-mean ensemble error across all 6 kinematic ENU states.
-* **Covariance consistency:** Empirical $1\sigma$ bounds match filter-predicted $1\sigma$ envelopes; 3D position ANEES stays within the 95% $\chi^2$ acceptance interval around the theoretical value ($n = 3$).
+### 1. Kalman Filter Monte Carlo Errors & Covariance Bounds (1,000 Runs)
+* **Unbiased estimation:** Zero-mean ensemble error across all 6 kinematic ENU position and velocity states.
+* **Covariance matching:** Empirical $\pm 1\sigma$ bounds closely track the filter-predicted $\pm 1\sigma$ envelopes after initial transient convergence.
+
+![KF Monte Carlo ENU Errors](docs/kf_mc_errors_enu.png)
+
+### 2. Statistical Consistency Metrics (ANEES & ANIS)
+* **Filter consistency:** 3D position ANEES and normalized innovation squared (ANIS) remain within the 95% $\chi^2$ acceptance bounds across the simulation horizon.
 
 ![KF ANEES and ANIS Validation](docs/kf_anees_anis.png)
 
-### 2. 3-DoF Atmospheric Launch & FTS Cutoff Propagation
-* RK4 integration of point-mass variable-mass equations in ENU with dynamic pressure ($q$), Mach number tracking, and stochastic wind gusts.
+### 3. 3-DoF Atmospheric Launch & FTS Cutoff Propagation
+* **Trajectory dynamics:** RK4 integration of point-mass variable-mass equations in ENU tracking dynamic pressure ($q$), Mach number, and stochastic wind gusts.
 
 ![3-DoF Trajectory Verification](docs/traj_3dof.png)
-
-![KF Monte Carlo ENU Errors](docs/kf_mc_errors_enu.png)
