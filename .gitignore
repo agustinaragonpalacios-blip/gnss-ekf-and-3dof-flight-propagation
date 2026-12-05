@@ -1,0 +1,9 @@
+*.asv
+*.autosave
+*.m~
+*.mat
+*.fig
+*.slxc
+*.mex*
+.DS_Store
+Thumbs.db
