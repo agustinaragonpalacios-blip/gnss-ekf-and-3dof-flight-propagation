@@ -22,3 +22,5 @@ Modular MATLAB framework implementing statistical state estimation (7-state Exte
 * RK4 integration of point-mass variable-mass equations in ENU with dynamic pressure ($q$), Mach number tracking, and stochastic wind gusts.
 
 ![3-DoF Trajectory Verification](docs/traj_3dof.png)
+
+![KF Monte Carlo ENU Errors](docs/kf_mc_errors_enu.png)
